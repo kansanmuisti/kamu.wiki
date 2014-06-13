@@ -21,7 +21,7 @@ Kansan muisti -sivusto on toteutettu
 [Tastypie](http://tastypieapi.org/)-laajennoksella. Tastypien olemassa
 olevat dokumentointityökalut eivät kuitenkaan taipuneet kaikkiin tarpeisiimme,
 joten kirjoitimme oman kevyen dokumentointijärjestelmän hyödyntäen
-(apidoc.js)[http://apidocjs.com/]-työkalua. Tämä yhdistelmä mahdollistaa
+[apidoc.js](http://apidocjs.com/)-työkalua. Tämä yhdistelmä mahdollistaa
 rajapinnan kaikkien kutsujen, parametrien ja palautuskenttien [dokumentaation](http://dev.kansanmuisti.fi/static/api_v1_doc/).
 
 Koko projektin lähdekoodi on [saatavilla avoimena lähdekoodina](https://github.com/kansanmuisti/kamu/).
