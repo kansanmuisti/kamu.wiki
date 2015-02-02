@@ -22,6 +22,6 @@ Kansan muisti -sivusto on toteutettu
 olevat dokumentointityökalut eivät kuitenkaan taipuneet kaikkiin tarpeisiimme,
 joten kirjoitimme oman kevyen dokumentointijärjestelmän hyödyntäen
 [apidoc.js](http://apidocjs.com/)-työkalua. Tämä yhdistelmä mahdollistaa
-rajapinnan kaikkien kutsujen, parametrien ja palautuskenttien [dokumentaation](http://dev.kansanmuisti.fi/static/api_v1_doc/).
+rajapinnan kaikkien kutsujen, parametrien ja palautuskenttien [dokumentaation](http://dev.kansanmuisti.fi/static/api_v1_doc/index.html).
 
 Koko projektin lähdekoodi on [saatavilla avoimena lähdekoodina](https://github.com/kansanmuisti/kamu/).
